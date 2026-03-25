@@ -91,3 +91,34 @@ optimization-algorithms-visual-guide/
 ## License
 
 MIT
+
+
+---
+
+## Contributors & Domain Experts
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/mlnjsh">
+        <img src="https://github.com/mlnjsh.png" width="80px;" alt="Milan Amrut Joshi"/><br />
+        <sub><b>Milan Amrut Joshi</b></sub>
+      </a><br />
+      <sub>Project Author</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/sagarvegad">
+        <img src="https://github.com/sagarvegad.png" width="80px;" alt="Sagar Vegad"/><br />
+        <sub><b>Sagar Vegad</b></sub>
+      </a><br />
+      <sub>Optimization visualization</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/jettify">
+        <img src="https://github.com/jettify.png" width="80px;" alt="jettify"/><br />
+        <sub><b>jettify</b></sub>
+      </a><br />
+      <sub>pytorch-optimizer library</sub>
+    </td>
+  </tr>
+</table>
